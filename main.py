@@ -2,7 +2,14 @@ from dataclasses import dataclass
 from drafter import *
 from bakery import assert_equal
 
-
+set_site_information(
+    author="Gabrielle Merriman",
+    description="A basic website that suggests calculus methods to users",
+    sources="Uploaded into the respiratory, CHATGPT LLM",
+    planning="Uploaded into the respiratory, design and brainstorming worksheets",
+    links="https://github.com/gmerrimaUD/calculus-1-compsci-final-project"
+)
+    
 # Stores each problem the student has attempted
 @dataclass
 class MyAttempt:
