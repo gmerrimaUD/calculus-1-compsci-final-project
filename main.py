@@ -623,6 +623,7 @@ start_server(State(
     "Differentiation",
     ""
 ))
+
 # Website appearance
 add_website_css("""
 body {
@@ -635,7 +636,7 @@ button {
     margin: 12px auto;
     padding: 12px;
     background-color: #800000;
-    color: #AFF4E3;
+    color: #FFF4E3;
     border: none;
     border-radius: 8px;
 }
