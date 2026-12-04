@@ -623,21 +623,3 @@ start_server(State(
     "Differentiation",
     ""
 ))
-
-# Website appearance
-add_website_css("""
-body {
-    background-color: #FFF4E3;
-}
-
-button {
-    display: block;
-    width: 250px;
-    margin: 12px auto;
-    padding: 12px;
-    background-color: #800000;
-    color: #FFF4E3;
-    border: none;
-    border-radius: 8px;
-}
-""") 
