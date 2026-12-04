@@ -624,24 +624,3 @@ start_server(State(
     "Differentiation",
     ""
 ))
-
-# Website appearance
-add_website_css("""
-#drafter-body-- {
-    background-color: #FFF4E3;
-    min-height: 100vh;
-    padding: 20px;
-}
-
-#drafter-body-- button {
-    display: block;
-    width: 250px;
-    margin: 12px auto;
-    padding: 12px;
-    background-color: #800000 !important;
-    color: #FFF4E3 !important;
-    border: none;
-    border-radius: 8px;
-    cursor: pointer;
-}
-""")
