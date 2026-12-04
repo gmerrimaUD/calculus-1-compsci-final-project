@@ -124,6 +124,7 @@ def index(state: State) -> Page:
         "Get help deciding where to start with your calculus problem!",
         "This application suggests techniques without solving the problem for you.",
         "\n",
+        "You can browse techniques or enter a problem!",
         Header("Get Started"),
         Button("Enter a New Problem", "select_operation"),
         "\n",
@@ -626,18 +627,21 @@ start_server(State(
 
 # Website appearance
 add_website_css("""
-body {
+#drafter-body-- {
     background-color: #FFF4E3;
+    min-height: 100vh;
+    padding: 20px;
 }
 
-button {
+#drafter-body-- button {
     display: block;
     width: 250px;
     margin: 12px auto;
     padding: 12px;
-    background-color: #800000;
-    color: #FFF4E3;
+    background-color: #800000 !important;
+    color: #FFF4E3 !important;
     border: none;
     border-radius: 8px;
+    cursor: pointer;
 }
 """)
